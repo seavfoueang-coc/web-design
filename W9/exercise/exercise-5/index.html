@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task List</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Stay organized</p>
+        <h1>Task list</h1>
+      </header>
+      <form id="taskForm">
+        <label for="description">Task</label>
+        <input id="description" name="description" type="text" maxlength="120" required />
+        <label for="priority">Priority</label>
+        <select id="priority" name="priority">
+          <option value="High">High</option>
+          <option value="Low">Low</option>
+        </select>
+        <button id="addButton" type="submit">Add task</button>
+      </form>
+      <p id="emptyMessage">No tasks yet. Add your first task above.</p>
+      <ul id="taskList" aria-live="polite"></ul>
+    </main>
+  </body>
+</html>
